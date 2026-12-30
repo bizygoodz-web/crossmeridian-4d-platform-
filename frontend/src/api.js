@@ -1,6 +1,7 @@
 const API_BASE =
   import.meta.env.VITE_API_URL || 'https://crossmeridian-4d-platform.onrender.com';
 
+
 async function request(path, options = {}) {
   const res = await fetch(`${API_BASE}${path}`, {
     headers: { 'Content-Type': 'application/json', ...(options.headers || {}) },
