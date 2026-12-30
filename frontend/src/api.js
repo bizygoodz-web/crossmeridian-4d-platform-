@@ -1,5 +1,4 @@
-const API_BASE =
-  import.meta.env.VITE_API_URL || 'https://crossmeridian-4d-platform.onrender.com';
+const API_BASE = 'https://crossmeridian-4d-platform.onrender.com';
 
 
 async function request(path, options = {}) {
